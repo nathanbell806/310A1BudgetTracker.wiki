@@ -15,12 +15,34 @@ The Budget Tracker project aims to create a personal finance application to enha
 ## Main Features
 * Two main flows, set a Savings Goal or set a Budget
 * The savings goal takes the income of the user - savings goal = budget
-* Track expense by categories
+* Track expenses by categories
 * Visualise spending
 
 ## Technology Stack
-* Java
+* Java with Maven
 * Java-Fx
+* Sonarcloud to check main branch and pull requests
+* Sonarlint installed on local device is recommended
+
+## Usage
+A user will start on the main page where they can choose between the aforementioned flows on how to proceed. From there they will be able to enter information about spending over the previous period. While on this page the budget will show how much money they have left to spend before they exceed the limit. Finally, they can choose to view a graphic about their spending which breaks down their spending into a pie chart to help visualize it.
+
+## Future updates
+There are many things that the app could have added that would extend the usefulness of the app. Bellow are some which the team has thought of.
+
+* Forecast data
+* Allow for customizability of time periods and categories
+* Export data
+* Multiple users on one budget, with different access levels
+
+## FAQ
+ANY FAQS
+
+
+
+
+
+
 
 
 
