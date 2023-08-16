@@ -17,6 +17,8 @@ This means after updating your fork by pulling from the main repo(310A1BudgetTra
 
 Now with your forked repo branch having your credentials and the main repo having its credentials, you can make the desired changes to the forked repos branch once you are satisfied with any changes and want to PR to the Main repo.
 
+At this point ensure you have sonarcloud set up by going to sonarcloud.io and following the steps to add your project. Under github actions you can click maven, but nothing will happen until you make the PR. You do need to add your Sonar_token to your forked repo. But the rest just ensure your username is in the correct spots.
+
 Then in order to run our first check on the quality of code in this branch, you should make a PR within your forked repo to another branch(which should be named appropriately, as this will be PRed into the main repo). 
 
 Your sonarcloud will complete the checks on the PR, which means we can accept these changes and move the code into the final branch on your forked repo.
