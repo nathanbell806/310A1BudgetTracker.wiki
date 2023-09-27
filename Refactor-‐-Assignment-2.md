@@ -21,4 +21,7 @@ By improving the UI/UX of the application, we have created a visually appealing 
 
 ## Corrected Aspect Ratio for Screen Compatibility
 
-Previously, the application had an incorrect aspect ratio, which resulted in display issues on various screen sizes. In the refactor, we have ensured that the application now fits most screen sizes without sacrificing usability or visual quality. This improvement provides a consistent and visually pleasing user experience across different devices and resolutions.
+Previously, the application had the screen size locked to be 1920 x 1080 which was too large to fit on most device screens, which resulted in display issues on various screen sizes. In the refactor, we have ensured that the application now fits most screen sizes without sacrificing usability or visual quality. This improvement provides a consistent and visually pleasing user experience across different devices and resolutions.
+
+## New Feature: Export to CSV File
+
