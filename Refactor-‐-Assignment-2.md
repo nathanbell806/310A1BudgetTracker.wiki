@@ -7,7 +7,7 @@ The refactor was instrumental in tackling several critical aspects of the applic
 
 ## Redesigned UI/UX
 
-The most prominent and transformative change in these refactors centered around the comprehensive overhaul of the Budget Tracker application's User Interface (UI) and User Experience (UX). The previous UI had aged over time, was cluttered, and had unnecessary elements, severely hampering user navigation and comprehension. 
+The most prominent and transformative change in these refactors centered around the comprehensive overhaul of the Budget Tracker application's User Interface (UI) and User Experience (UX). The previous UI was cluttered, and had unnecessary elements, severely hampering user navigation and comprehension. 
 
 The previous design had started to hinder user engagement due to its dated appearance and cluttered layout. We found it increasingly challenging to navigate and comprehend the application effectively. The redesigned UI created a cleaner, more visually appealing appearance for the application. We eliminated Visual clutter and simplified the interface to create a more elegant user atmosphere. The design was modernized to attract and retain users, making the Budget Tracker a more compelling tool for managing personal finances.
 
