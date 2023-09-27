@@ -13,9 +13,9 @@ The previous design had started to hinder user engagement due to its dated appea
 
 In the refactor, we conscientiously embraced modern design principles, focusing on minimalism, consistency, and user-centered design. This approach fostered an environment where users could engage with the application effortlessly.
 
-In addition to the visible UI/UX enhancements, it's noteworthy that the code-base for the new design has undergone substantial improvements. The new code for UI/UX is notably better, cleaner, and shorter than its predecessor. 
+In addition to the visible UI/UX enhancements, it's noteworthy that the code-base for the new design has undergone substantial improvements. The new code for UI/UX is notably better, cleaner, and shorter than its predecessor.
 
-We took several measures to ensure this. We refactored the code to follow a modular and reusable structure, reducing redundancy and making it easier to maintain. Complex logic and convoluted code paths were simplified, reducing code complexity.
+We took several measures to ensure this. We refactored the code to follow a modular and reusable structure, reducing redundancy and making it easier to maintain. Complex logic and convoluted code paths were simplified, reducing code complexity. We reduced the number of unnecessary JavaFX elements that restricted future scalability. The revised version now contains more appropriate JavaFX elements that are easier for future developers to work with and promotes scalability.
 
 By improving the UI/UX of the application, we have created a visually appealing and user-friendly interface and ensured that the application's underlying architecture is robust, maintainable, and scalable, setting a solid foundation for future development and enhancements.
 
@@ -34,3 +34,7 @@ Another important addition is the forecasting feature. This feature leverages hi
 ## Fix: Build Configurations for Sonar
 
 During the Budget Tracker application refactor, we addressed critical Sonar build configuration issues that previously hindered our development workflow. The previous Sonar build configuration would not work with the workflow we had to follow on GitHub. This brought challenges, including inconsistent code analysis, integration delays, and limited quality control. To resolve these issues, we refined and customized the Sonar configurations to align with our workflow, seamlessly integrated Sonar into our CI pipeline, and automated code quality assessments. Consequently, this effort significantly enhanced code quality streamlined our development process, and ensured adherence to best practices, reinforcing our commitment to long-term maintainability in line with the principles discussed in week 7's lecture on legacy code.
+
+## Fix: Project Structure
+
+During the Budget Tracker application refactor, we identified and resolved inconsistencies in the project structure, particularly the misplacement of controller classes within incorrect packages (BudgetCategoriesController and CategoryItemController). This structural realignment was essential to enhance code organization and maintainability. We identified the issues and reorganized and relocated the affected classes to appropriate packages, aligning with the rest of the code-base. This restructuring improved code maintainability by enhancing discoverability and facilitating efficient development and troubleshooting.
