@@ -25,3 +25,12 @@ Previously, the application had the screen size locked to be 1920 x 1080 which w
 
 ## New Feature: Export to CSV File
 
+One of the significant enhancements introduced during the refactoring is adding the "Export to CSV" feature. This feature allows users to export their financial data to a CSV file, making it easier to analyze their spending patterns, create custom reports, or integrate their data with other financial tools. This feature empowers users with more control and flexibility over their financial data.
+
+## New Feature: Forecasting
+
+Another important addition is the forecasting feature. This feature leverages historical financial data to give users insights into future economic trends and potential financial outcomes. Users can now make more informed decisions and plan for their financial goals more effectively. This addition aligns with the core purpose of the Budget Tracker application, which is to help users achieve financial stability and work towards financial freedom.
+
+## Fix: Build Configurations for Sonar
+
+During the Budget Tracker application refactor, we addressed critical Sonar build configuration issues that previously hindered our development workflow. The previous Sonar build configuration would not work with the workflow we had to follow on GitHub. This brought challenges, including inconsistent code analysis, integration delays, and limited quality control. To resolve these issues, we refined and customized the Sonar configurations to align with our workflow, seamlessly integrated Sonar into our CI pipeline, and automated code quality assessments. Consequently, this effort significantly enhanced code quality streamlined our development process, and ensured adherence to best practices, reinforcing our commitment to long-term maintainability in line with the principles discussed in week 7's lecture on legacy code.
